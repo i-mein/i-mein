@@ -1,7 +1,7 @@
 <!-- ============================  HEADER  ============================ -->
 
 <h1 align="center">Ioannis Meintanis</h1>
-<h3 align="center">Lead AI Research Engineer </h3>
+<h3 align="center">AI Research Engineer </h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/imeintanis/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
@@ -17,7 +17,7 @@
 - 🏭 **Technical lead on 15+ EU-funded R&D projects**, shipping AI to real industrial pilots — e.g. **CARDIMED** (€20M, 51 partners) and **TRINEFLEX** (5 energy-intensive plants).
 - 📦 **Designed, trained and benchmarked the deep-learning models behind [COREbeat](https://www.core-innovation.com/core-beat)**, an IoT + AI predictive-maintenance product now running at **13+ industrial customers**; One early warning at EYDAP avoided an **estimated €50K** in replacement and downtime.
 - 🧠 **Time-series**; **LLMs & AI agents**; **reinforcement learning & optimisation**; **computer vision**, applied to Physical AI: Internet-of-Things sensors, hybrid digital twins, energy systems, metal 3D printing.
-- 👥 **Lead a team of up to 11 AI engineers**; developing the company's agentic-AI stack (Google ADK, Model Context Protocol, Agent-to-Agent).
+- 👥 **AI Engineering Team Lead**; developing the company's agentic-AI stack.
 - 🎓 **PhD in Control Engineering** (City, University of London) · [24 publications](https://www.researchgate.net/profile/Ioannis-Meintanis).
 
 **In the news:**
